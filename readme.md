@@ -8,6 +8,8 @@ This repository documents my journey of learning Java, strengthening programming
 
 I am building a strong foundation in **Core Java, Object-Oriented Programming (OOP), Data Structures and Algorithms (DSA), and competitive programming concepts** while preparing for software development opportunities and technical interviews.
 
+Currently, I have completed **60 Java programming problems**, covering basic programming, number-based problems, pattern programming, and string manipulation.
+
 ---
 
 ## Repository Objectives
@@ -18,6 +20,7 @@ I am building a strong foundation in **Core Java, Object-Oriented Programming (O
 - Improve logical thinking and problem-solving skills.
 - Solve coding problems relevant to technical interviews.
 - Write clean, readable, and efficient Java code.
+- Understand time and space complexity.
 - Prepare for software engineering and Specialist Programmer opportunities.
 
 ---
@@ -26,10 +29,11 @@ I am building a strong foundation in **Core Java, Object-Oriented Programming (O
 
 | Technology | Purpose |
 |---|---|
-| Java | Primary Programming Language |
-| JDK | Java Development Environment |
+| Java (JDK 21) | Primary Programming Language |
 | VS Code | Code Editor |
-| Git & GitHub | Version Control and Code Management |
+| Git | Version Control |
+| GitHub | Repository and Code Management |
+| Windows PowerShell | Compilation and Execution |
 
 ---
 
@@ -39,8 +43,8 @@ I am building a strong foundation in **Core Java, Object-Oriented Programming (O
 |---|---|---|---|
 | 01 | Java Basics | Variables, Data Types, Operators, Input/Output | Completed |
 | 02 | Number Programs | Prime, Palindrome, Armstrong, Fibonacci, etc. | Completed |
-| 03 | Pattern Programs | Star, Number, Pyramid, Hollow Patterns | Completed |
-| 04 | String Programming | String Operations and Problem Solving | Upcoming |
+| 03 | Pattern Programming | Star, Number, Pyramid, Hollow Patterns | Completed |
+| 04 | String Programming | String Operations and Problem Solving | Completed |
 | 05 | Arrays | Searching, Sorting, Array Manipulation | Upcoming |
 | 06 | OOP Concepts | Classes, Objects, Inheritance, Polymorphism | Upcoming |
 | 07 | Exception Handling | Try-Catch, Finally, Custom Exceptions | Upcoming |
@@ -54,9 +58,11 @@ I am building a strong foundation in **Core Java, Object-Oriented Programming (O
 
 ## Java Programs Completed
 
-Currently, this repository contains **38 Java programs** covering programming fundamentals, mathematical problem-solving, number logic, nested loops, and pattern programming.
+**Total Programs Completed: 60**
 
-### Part 1 – Basic Java & Number Programs
+This repository currently contains 60 Java programs divided into three learning sections.
+
+### Part 1 – Basic Java & Number Programs (1–26)
 
 | No. | Program | Concept |
 |---|---|---|
@@ -87,7 +93,7 @@ Currently, this repository contains **38 Java programs** covering programming fu
 | 25 | Strong Numbers in a Given Range | Number Logic & Loops |
 | 26 | Automorphic Number | Number Logic & Modulus |
 
-### Part 2 – Pattern Programming
+### Part 2 – Pattern Programming (27–38)
 
 | No. | Program | Concept |
 |---|---|---|
@@ -104,20 +110,49 @@ Currently, this repository contains **38 Java programs** covering programming fu
 | 37 | Repeated Number Triangle | Nested Loops |
 | 38 | Floyd's Triangle | Number Sequences & Nested Loops |
 
+### Part 3 – String Programming (39–60)
+
+| No. | Program | Concept |
+|---|---|---|
+| 39 | Reverse a String | String Traversal |
+| 40 | String Palindrome | String Comparison |
+| 41 | Count Vowels and Consonants | Character Checking |
+| 42 | Count Words | String Splitting |
+| 43 | Character Frequency | Frequency Counting |
+| 44 | Remove Duplicate Characters | String Manipulation |
+| 45 | First Non-Repeated Character | Character Frequency |
+| 46 | First Repeated Character | Character Frequency |
+| 47 | Anagram Check | Sorting & String Comparison |
+| 48 | Longest Word in a String | String Splitting |
+| 49 | Shortest Word in a String | String Splitting |
+| 50 | Reverse Each Word | Nested Loops & Strings |
+| 51 | Reverse Word Order | String Manipulation |
+| 52 | Check Only Digits | Character Validation |
+| 53 | Check Only Alphabets | Character Validation |
+| 54 | Count Uppercase and Lowercase Letters | Character Checking |
+| 55 | Count Letters, Digits, Spaces, and Special Characters | Character Classification |
+| 56 | Remove All Whitespaces | String Manipulation |
+| 57 | Remove All Occurrences of a Given Character | Character Comparison |
+| 58 | Replace a Character in a String | String Manipulation |
+| 59 | Find the Maximum Occurring Character | Frequency Counting |
+| 60 | Find the Minimum Occurring Character | Frequency Counting |
+
 ---
 
 ## Upcoming Programs
 
-The next learning section will focus on:
+The next stage of my learning journey will focus on:
 
-- String Programming
 - Array Programming
-- Object-Oriented Programming
+- Object-Oriented Programming (OOP)
 - Exception Handling
-- Collections Framework
-- Searching and Sorting
+- Java Collections Framework
+- Searching and Sorting Algorithms
 - Data Structures and Algorithms
+- Advanced Problem Solving
 - Java Mini Projects
+
+The repository will continue to grow as I complete more programming problems and strengthen my Java skills.
 
 ---
 
@@ -160,6 +195,7 @@ Replace `AddTwoNumbers` with the name of the Java program you want to execute.
 - Improve coding efficiency and logical thinking.
 - Prepare for technical interviews and Specialist Programmer opportunities.
 - Build practical Java applications.
+- Maintain consistency in programming practice.
 
 ---
 
